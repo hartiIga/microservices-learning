@@ -1,0 +1,11 @@
+-- create table student (
+--     id bigint not null primary key,
+--     name varchar(255),
+--     email varchar(255),
+-- );
+
+-- insert into student (id, name, email) values (1, 'John Doe', 'john.doe@example.com');
+-- insert into student (id, name, email) values (2, 'Jane Doe', 'jane.doe@example.com');
+-- insert into student (id, name, email) values (3, 'Sophie Doe', 'sophie.doe@example.com');
+-- insert into student (id, name, email) values (4, 'richard Doe', 'richard.doe@example.com');
+-- insert into student (id, name, email) values (5, 'bernard Doe', 'bernard.doe@example.com');
